@@ -544,7 +544,7 @@ namespace BorderlessApp
             pickerForm.AcceptButton = okButton;
             pickerForm.CancelButton = cancelButton;
 
-            // Double-clicking a row is a shortcut for "Add Selected".
+            // Double-clicking a row is a shortcut for "Add Selected"
             listBox.DoubleClick += (s, args) =>
             {
                 if (listBox.SelectedIndex >= 0)
