@@ -11,7 +11,7 @@ automatically from then on. even if you launch the app before the game.  This on
 4. From now on, whenever that game process is detected running (even if you opened this app first), it'll automatically be made borderless within ~1.5 seconds.
 5. Closing the main window just minimizes it to the system tray so the watcher keeps running — use the tray icon's right-click menu to fully **Exit**.
 6. Check **Start with Windows** if you want it running automatically at login (so you never have to remember to launch it first).
-7. Clicking **Remove Selected** restores that game's title bar and original size/position immediately (if it's currently running), then forgets about it — it won't be touched again unless you re-add it. This works even across app restarts, since the original size/position is saved to `config.json`, not just kept in memory.
+7. Clicking **Remove Selected** restores that game's title bar and original size/position immediately (if it's currently running), then forgets about it. It won't be touched again unless you re-add it. This works even across app restarts, since the original size/position is saved to `config.json`, not just kept in memory.
 8. Only one instance can run at a time — launching a second copy while one is already running (even minimized to the tray) shows a message instead of starting a duplicate watcher.
 
 ## Known limitations / things to improve next
